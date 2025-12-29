@@ -1,0 +1,249 @@
+.pageWrapper {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  background: #f8fbff;
+  overflow-x: hidden;
+  background-image: url('../../assets/images/login_bg.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center top; /* or center bottom, etc. */
+}
+
+
+
+.loginContainer {
+  display: flex;
+  max-width: 900px;
+  width: 100%;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.5s ease-out;
+  max-height: 100vh;
+}
+
+.leftPane {
+  flex: 2;
+  padding: 2.5rem;
+  background: white;
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.heading {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #1e40af;
+  line-height: 1.2;
+}
+
+.subheading {
+  color: #64748b;
+  font-size: 0.9375rem;
+}
+
+.inputWrapper {
+  position: relative;
+  margin-bottom: 1.75rem;
+  min-height: 1.3rem;
+}
+
+.inputIconWrap {
+  position: relative;
+  top: 35px;
+  left: 0.75rem;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.inputIcon {
+  color: #64748b;
+  font-size: 1rem;
+}
+
+.inputField {
+  width: 100%;
+  padding: 0.8rem 0.8rem 0.8rem 2.5rem !important;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  background-color: #f8fafc !important;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.inputField:focus {
+  outline: none;
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.3);
+}
+
+.inputFeedback {
+  display: block;
+  min-height: 1.2em;
+  margin-top: 0.25rem;
+  font-size: 0.92rem;
+  color: #dc2626;
+}
+
+.inputField:valid ~ .inputFeedback,
+.inputField:not(:invalid) ~ .inputFeedback {
+  visibility: hidden;
+}
+
+.inputField:invalid ~ .inputFeedback {
+  visibility: visible;
+}
+
+.loginButton {
+  width: 100%;
+  padding: 0.75rem;
+  background: #0932a3;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 3rem;
+  margin-top: 1rem;
+}
+
+.loginButton:hover {
+  background: #1e40af;
+  transform: translateY(-1px);
+}
+
+.loginButton:active {
+  transform: translateY(0);
+}
+
+.loginButton:disabled {
+  background: #bfdbfe;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.spinner {
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s ease-in-out infinite;
+}
+
+.rightPane {
+  flex: 1;
+  background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+  padding: 2rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.lockIcon {
+  margin-bottom: 1.5rem;
+}
+
+.rightPaneTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.rightPaneText {
+  opacity: 0.9;
+  font-size: 0.9375rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .pageWrapper {
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+        background-image: none; /* remove image */
+    background-color: #f8fbff; /* fallback background */
+  }
+
+  .loginContainer {
+    flex-direction: column;
+    max-height: none;
+    margin: 0.5rem;
+  }
+
+  .leftPane {
+    order: 2;
+    padding: 1.5rem;
+    min-height: auto;
+    flex: 1;
+  }
+
+  .rightPane {
+    order: 1;
+    padding: 1.5rem;
+  }
+
+  .inputWrapper {
+    margin-bottom: 1.25rem;
+  }
+
+  .inputField {
+    padding: 0.75rem 0.75rem 0.75rem 2.25rem !important;
+  }
+
+  .inputIconWrap {
+    top: 34px;
+  }
+
+  .form {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 400px) {
+  .leftPane,
+  .rightPane {
+    padding: 1rem;
+  }
+
+  .heading {
+    font-size: 1.75rem;
+  }
+
+  .loginButton {
+    height: 2.75rem;
+    font-size: 0.9rem;
+  }
+}

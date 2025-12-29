@@ -1,0 +1,349 @@
+/* Reports.module.css */
+.supervisorReports {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Header Styles */
+.header {
+  color: #2c3e50;
+  font-size: 1.75rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Tabs */
+.customTabs {
+  border-bottom: 1px solid #e9ecef;
+}
+
+.customTabs .nav-link {
+  color: #6c757d;
+  font-weight: 500;
+  padding: 0.75rem 1.25rem;
+  border: none;
+  display: flex;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.customTabs .nav-link:hover {
+  color: #2c3e50;
+  background-color: rgba(44, 62, 80, 0.05);
+  border: none;
+}
+
+.customTabs .nav-link.active {
+  color: #3498db;
+  background-color: transparent;
+  border: none;
+  border-bottom: 3px solid #3498db;
+  font-weight: 600;
+}
+
+/* Filter Card */
+.filterCard {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04);
+  border-radius: 12px;
+  background: #fff;
+  transition: box-shadow 0.3s ease;
+}
+
+.filterCard:hover {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.05);
+}
+
+.filterGroup {
+  margin-bottom: 0;
+}
+
+.filterLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.filterSelect, .filterInput {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+}
+
+.filterSelect:focus, .filterInput:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.clearFiltersBtn {
+  background: none;
+  border: none;
+  color: #3498db;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.clearFiltersBtn:hover {
+  background-color: rgba(52, 152, 219, 0.1);
+}
+
+/* Summary Cards */
+.summaryCard {
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+}
+
+.summaryCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.cardTitle {
+  color: #718096;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.cardValue {
+  color: #2d3748;
+  font-weight: 700;
+  font-size: 1.75rem;
+}
+
+.cardIconWrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(52, 152, 219, 0.1);
+}
+
+.cardIcon {
+  color: #3498db;
+  width: 20px;
+  height: 20px;
+}
+
+/* Table Styles */
+.tableCard {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04);
+}
+
+.tableHeader {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.dataTable {
+  margin: 0;
+}
+
+.dataTable thead th {
+  background-color: #f8f9fa;
+  color: #718096;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.dataTable tbody td {
+  padding: 1rem 1.5rem;
+  vertical-align: middle;
+  border-bottom: 1px solid #e9ecef;
+  color: #4a5568;
+  font-size: 0.875rem;
+}
+
+.tableRow:hover {
+  background-color: #f8f9fa;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #3498db;
+  color: white;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.avatarPrimary {
+  background-color: #3498db;
+}
+
+/* No Data States */
+.noData, .noMessages {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #a0aec0;
+}
+
+.noDataIcon, .noMessagesIcon {
+  margin-bottom: 1rem;
+  color: #e2e8f0;
+}
+
+/* Refresh Button */
+.refreshBtn {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.625rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #718096;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.refreshBtn:hover {
+  background-color: #f7fafc;
+  color: #3498db;
+  border-color: #cbd5e0;
+}
+
+/* Message Cards */
+.messageCard {
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.messageCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header {
+    font-size: 1.5rem;
+  }
+  
+  .filterCard .card-body {
+    padding: 1.5rem;
+  }
+  
+  .filtersRow {
+    margin-top: 0.5rem;
+  }
+  
+  .dataTable thead {
+    display: none;
+  }
+  
+  .dataTable tbody tr {
+    display: block;
+    margin-bottom: 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+  }
+  
+  .dataTable tbody td {
+    display: block;
+    text-align: right;
+    padding: 0.75rem;
+    position: relative;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  
+  .dataTable tbody td:last-child {
+    border-bottom: none;
+  }
+  
+  .dataTable tbody td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 0.75rem;
+    font-weight: 600;
+    color: #718096;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+  }
+  
+  .summaryCard .card-body {
+    padding: 1.5rem;
+  }
+  
+  .cardValue {
+    font-size: 1.5rem;
+  }
+}
+
+/* Animation for loading states */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.tableRow {
+  animation: fadeIn 0.3s ease;
+}
+
+/* Custom scrollbar for table */
+.table-responsive::-webkit-scrollbar {
+  height: 8px;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}
+
+/* Status badges */
+.statusBadge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+/* Search input */
+.input-group-text {
+  background-color: #f7fafc;
+  border: 1px solid #e2e8f0;
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+}
+
+.input-group .form-control {
+  border-left: none;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Tab content animation */
+.tab-content > .tab-pane {
+  animation: fadeIn 0.3s ease;
+}

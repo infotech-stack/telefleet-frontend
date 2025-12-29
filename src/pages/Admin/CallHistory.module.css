@@ -1,0 +1,183 @@
+
+.header {
+  color: #2c3e50;
+  font-weight: 600;
+  margin: 0;
+}
+
+.resultsCount {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+/* Statistics Cards */
+.statCard {
+  border: none !important;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1) !important;
+  transition: transform 0.2s;
+}
+
+.statCard:hover {
+  transform: translateY(-5px);
+}
+
+.statIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statIcon.totalCalls {
+  background-color: rgba(13, 110, 253, 0.1);
+  color: #0d6efd;
+}
+
+.statIcon.interested {
+  background-color: rgba(25, 135, 84, 0.1);
+  color: #198754;
+}
+
+.statIcon.notInterested {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: #dc3545;
+}
+
+.statIcon.missed {
+     background-color: rgba(164, 124, 6, 0.1);
+    color: #c38720;
+}
+
+/* Table Styles */
+.callTable {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
+
+.tableHeader {
+  background-color: #f1f5f9;
+}
+
+.tableHeader th {
+  padding: 1rem;
+  font-weight: 600;
+  color: #374151;
+  border-top: none;
+  vertical-align: middle;
+}
+
+.sortableHeader {
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s;
+}
+
+.sortableHeader:hover {
+  background-color: #e9ecef;
+}
+
+.tableRow td {
+  padding: 1rem;
+  vertical-align: middle;
+  border-color: #f1f5f9;
+}
+
+.tableRow:hover {
+  background-color: #f8f9fa;
+}
+
+.timeCell {
+  white-space: nowrap;
+}
+
+.statusBadge {
+  padding: 0.35rem 0.65rem;
+  border-radius: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  display: inline-block;
+}
+
+/* Filter Section */
+.filterSection {
+  background-color: white;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1) !important;
+}
+/* Elegant Notes Button */
+.notesButton {
+  padding: 0 !important;
+  text-decoration: none !important;
+  color: #1e3fa5 !important;
+  transition: all 0.3s ease-in-out !important;
+  border: none !important;
+  background: transparent !important;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.notesButton:hover {
+  color: #02C4B1 !important;
+  transform: translateY(-1px);
+  background: transparent !important;
+  border: none !important;
+}
+
+.notesButton:active,
+.notesButton:focus {
+  box-shadow: none !important;
+  outline: none !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.buttonContent {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.notesIcon {
+  font-size: 0.95rem;
+  transition: transform 0.2s ease;
+}
+
+.notesButton:hover .notesIcon {
+  transform: scale(1.1);
+}
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+  
+  .callTable {
+    font-size: 0.8rem;
+  }
+  
+  .tableHeader th,
+  .tableRow td {
+    padding: 0.5rem;
+  }
+  
+  .statCard .card-body {
+    padding: 1rem;
+  }
+  
+  .statIcon {
+    padding: 0.5rem !important;
+  }
+}
+
+/* Animation for loading */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.tableRow {
+  animation: fadeIn 0.3s ease-in;
+}

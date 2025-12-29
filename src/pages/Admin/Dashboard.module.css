@@ -1,0 +1,328 @@
+.dashboard {
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+/* Card Styling */
+.cardContainer {
+  border: none !important;
+  border-radius: 0.75rem;
+box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  background: white;
+  padding: 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.cardContainer:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Page Header */
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pageTitle {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.pageSubtitle {
+  color: #64748b;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.exportButtons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btnExcel {
+  color: #059669 !important;
+  border-color: #d1fae5 !important;
+  background: #f0fdf4 !important;
+  display: flex;
+  align-items: center;
+}
+
+.btnExcel:hover {
+  background: #dcfce7 !important;
+  border-color: #a7f3d0 !important;
+}
+
+
+/* Stat Cards */
+.statCard {
+  color-scheme: cardContainer;
+  text-align: left;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  border:none !important;
+}
+
+.statHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.statIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.statIcon.calls { background: linear-gradient(135deg, #4c8aef 0%, #4773ec 100%); }
+.statIcon.leads { background: linear-gradient(135deg, #32e0a6 0%, #14bf8f 100%); }
+.statIcon.followups { background: linear-gradient(135deg, #ffba42 0%, #ffa135 100%); }
+.statIcon.conversion { background: linear-gradient(135deg, #44d8f2 0%, #0ba5d0 100%); }
+
+.statLabel {
+  color: #343c47;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.75rem;
+}
+
+.statProgress {
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 3px;
+}
+
+.statProgressBar {
+  height: 100%;
+  border-radius: 3px;
+}
+
+.statProgressBar.calls { background: #3b82f6; }
+.statProgressBar.leads { background: #10b981; }
+.statProgressBar.followups { background: #f59e0b; }
+.statProgressBar.conversion { background: #06b6d4; }
+
+/* Chart Cards */
+.chartCard {
+  color-scheme: cardContainer;
+  border: none !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.chartHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.chartTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.viewAllLink {
+  color: #4f46e5;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.viewAllLink:hover {
+  color: #3730a3;
+}
+
+/* Charts */
+.donutChart {
+  height: 300px;
+}
+
+.donutChart {
+  /* height: 280px; */
+  padding: 0 1rem 1.5rem;
+  margin: 0 auto;
+}
+
+/* For the tooltip */
+.recharts-default-tooltip {
+  border-radius: 8px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1) !important;
+  border: none !important;
+}
+
+.recharts-tooltip-item {
+  color: #4f46e5 !important;
+  font-weight: 500 !important;
+}
+
+.recharts-legend-item-text {
+  color: #64748b !important;
+  font-size: 0.75rem !important;
+}
+
+.barChartContainer {
+  height: 300px;
+}
+
+.barChartContainer .recharts-bar-rectangle {
+  width: 40px !important;
+}
+
+/* Table Card */
+.tableCard {
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  background: white;
+  border:none !important;
+}
+
+.tableHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tableTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+.tableResponsive {
+  width: 100%;
+  overflow-x: auto;  /* ✅ enables horizontal scroll on small screens */
+}
+
+
+/* Table Styles */
+.table {
+  width: 100%;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.table thead th {
+  background: #f8fafc;
+  font-weight: 600;
+  font-size: 0.75rem;
+  color: #181c21;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.75rem 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.table tbody td {
+  padding: 1rem 1.5rem;
+  color: #334155;
+  font-size: 0.875rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Status Badge */
+.statusBadge {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  padding: 0.45rem 0.6rem;
+  border-radius: 4rem;
+  letter-spacing: 0.05em;
+  background-color: #dcfbe9 !important;
+  color:rgb(2, 108, 2);
+}
+
+/* View All Link */
+.viewAllLink {
+  color: #4f46e5;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.viewAllLink:hover {
+  text-decoration: underline;
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pageHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .statValue {
+  font-size: 1.2rem;
+  }
+  .statIcon{
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+  }
+  .statLabel{
+    font-size: small;
+  }
+   .table thead {
+    display: none; /* ✅ hide header on small screens */
+  }
+
+  .table tbody tr {
+    display: block;
+    margin-bottom: 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+  }
+
+  .table tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+    font-size: 0.85rem;
+    border: none;
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  .table tbody td:last-child {
+    border-bottom: none;
+  }
+
+  .table tbody td::before {
+    content: attr(data-label); /* ✅ shows column name */
+    font-weight: 600;
+    color: #475569;
+    margin-right: 0.75rem;
+    text-transform: capitalize;
+  }
+}

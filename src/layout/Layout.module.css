@@ -1,0 +1,601 @@
+/* ====== LAYOUT CONTAINER ====== */
+.layoutContainer {
+  height: 100vh;
+  background-color: #F8FAFC;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ====== MOBILE NAVBAR FOR ADMIN/SUPERVISOR ====== */
+.mobileNavbar {
+  display: none;
+  background:#1E3FA5;
+  color: white;
+  padding: 12px 16px;
+  position: sticky;
+  top: 0;
+  z-index: 1040;
+}
+
+.mobileNavbarContent {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.mobileBrand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: white;
+}
+
+.mobileLogo {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  background: white;
+}
+
+@media (max-width: 991px) {
+  .mobileNavbar {
+    display: block;
+  }
+}
+
+.sidebarCloseBtn {
+  display: none;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  z-index: 10;
+}
+
+@media (max-width: 991px) {
+  .sidebarCloseBtn {
+    display: block;
+  }
+}
+
+/* ====== SIDEBAR ====== */
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #1E3FA5 0%, #152B73 100%);
+  box-shadow: 2px 0 15px rgba(0, 0, 0, 0.08);
+  overflow-y: auto;
+  z-index: 1050;
+  transition: transform 0.3s ease;
+}
+
+.sidebarHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 6px;
+}
+
+.appName {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.sidebarTopLinks {
+  flex-grow: 1;
+  padding: 1rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebarLink {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  margin: 4px 0;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+
+.sidebarLink:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-left: 4px solid #7A7C7C;
+  padding-left: 12px;
+  font-weight: 600;
+}
+
+.sidebarLinkActive {
+  background: rgba(255, 255, 255, 0.15);
+  border-left: 4px solid #02C4B1;
+  padding-left: 12px;
+  font-weight: 600;
+}
+
+.sidebarFooter {
+  margin-top: auto;
+  padding: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+
+/* ====== USER DROPDOWN IN SIDEBAR ====== */
+.sidebar .userDropdown {
+  width: 100%;
+  position: relative;
+}
+
+.sidebar .dropdownToggle {
+  cursor: pointer;
+  width: 100%;
+}
+
+.sidebar .userProfile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  padding: 8px 0;
+}
+
+.sidebar .avatarCircle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgb(49, 88, 164) !important;
+  color: white !important;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.sidebar .username {
+  font-weight: 600;
+  color: white;
+  font-size: 0.95rem;
+}
+
+.sidebar .userRole {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.8rem;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+.sidebar .animatedDropdown {
+  background: linear-gradient(180deg, #f2f5ff54 0%, #8fa3e6 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar .dropdownItem {
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.2s ease;
+  text-decoration: none !important;
+  cursor: pointer;
+}
+
+.sidebar .dropdownItem:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  text-decoration: none;
+}
+/* Add this to your Layout.module.css */
+.confirmationModal {
+  z-index: 2000 !important; /* Higher than sidebar z-index (1050) */
+}
+
+/* Ensure modal backdrop covers everything */
+.modalBackdrop {
+  z-index: 1999 !important; /* Just below the modal but above sidebar */
+}
+.sidebar .dropdownIcon {
+  font-size: 0.9rem;
+}
+
+/* ====== MAIN CONTENT ====== */
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  margin-left: 0;
+  /* default (telecaller, no sidebar) */
+}
+
+.withSidebar {
+  margin-left: 260px;
+  /* only when sidebar exists */
+}
+
+/* ====== NAVBAR ====== */
+.navbarCustom {
+  padding: 0 28px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Telecaller Navbar (Blue) */
+.telecallerNavbar {
+  background: #1e3fa5;
+  color: #ffffff !important;
+}
+
+.telecallerNavbar .brandName,
+.telecallerNavbar .username,
+.telecallerNavbar .notificationIcon {
+  color: #ffffff !important;
+  text-transform: capitalize !important;
+}
+
+.brandName {
+  color: #ffffff !important;
+}
+
+.telecallerNavbar .avatarCircle {
+  background: #ffffff;
+  color: #1e3fa5;
+}
+
+.smallToggleBtn {
+  padding: 6px 9px !important;
+  font-size: 0.8rem !important;
+  border-radius: 4px;
+  color: #152B73 !important;
+  font-weight: 800 !important;
+}
+
+/* ===== Telecaller Navbar Links ===== */
+.telecallerNavbar .navLink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #ffffff !important;
+  padding: 8px 20px !important;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+  margin: 0 6px;
+
+}
+
+.telecallerNavbar .navLink:hover {
+  background: rgba(255, 255, 255, 0.15);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.telecallerNavbar .navIcon {
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+}
+
+.telecallerNavbar .activeNavLink {
+  background: rgba(255, 255, 255, 0.2);
+  font-weight: 700;
+  border-bottom: 2px solid #02c4b1;
+}
+.sidebarToggleBtn{
+    background-color: rgb(255, 255, 255) !important;
+    border: none !important;
+    border-radius: 4px !important;
+    padding: 2px 10px 3px 10px !important;
+    color: #7b7b7b;
+}
+
+.navbarContainer {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 24px;
+}
+
+/* ==== Brand ==== */
+.navbarBrand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #1e3fa5 !important;
+}
+
+.navbarLogo {
+  border-radius: 6px;
+  background-color: white;
+}
+
+.brandName {
+  color: #1e3fa5;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* ==== User Section ==== */
+.userSection {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.userProfile {
+  display: flex;
+  align-items: center;
+  text-transform: capitalize;
+  gap: 10px;
+  color: white;
+  font-weight: 500;
+  margin-top: 4px !important;
+}
+
+.userRole {
+  color: #585858;
+  font-size: 12px;
+  font-weight: 300 !important;
+}
+
+.avatarCircle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #ffffff !important;
+  color: rgb(13, 63, 162) !important;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  cursor:pointer;
+}
+
+.username {
+  font-weight: 600;
+  color: #1e3fa5;
+  max-width: 140px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  margin-right: 10px !important;
+}
+
+/* ====== CONTENT AREA ====== */
+.contentArea {
+  overflow-y: auto;
+  padding: 24px 32px;
+  background-color: #f8fafc;
+}
+
+/* === MENU ICON */
+.menuIcon {
+  background-color: rgb(142, 29, 29);
+  padding: 6px 11px;
+  border-radius: 4px;
+}
+
+.telecallerRole {
+  display: none;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 991px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    transition: left 0.3s ease;
+    z-index: 2000;
+  }
+
+  .sidebar.sidebarOpen {
+    left: 0;
+  }
+
+  .mainContent {
+    margin-left: 0 !important;
+  }
+
+  /* Navbar fix for telecaller */
+  .telecallerNavbar .navbar-collapse {
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(180deg, #1E3FA5 0%, #152B73 100%) !important;
+    padding: 10px 15px;
+    border-radius: 0 0 8px 8px;
+    z-index: 1500;
+  }
+
+  .telecallerNavbar .navbar-collapse .navLink {
+    display: block;
+    width: 100%;
+    padding: 12px 16px;
+    margin: 6px 0;
+    text-align: left;
+  }
+
+  .navbarCustom {
+    background: #1E3FA5;
+    height: 61px;
+  }
+
+  .navbarContainer {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 14px;
+    background-color: #1E3FA5;
+  }
+
+  .telecallerNavbar .navLink {
+    gap: 22px;
+    padding: 11px 9px !important;
+  }
+
+  .userProfile {
+    gap: 14px;
+    margin-bottom: 22px;
+    margin-left: 9px;
+    margin-top: 4px;
+  }
+    .avatarCircle{
+    width: 32px!important;
+    height: 32px!important;
+  }
+
+  /* Fix dropdown positioning for mobile */
+  .sidebar .animatedDropdown {
+    position: absolute !important;
+    bottom: 100% !important;
+    top: auto !important;
+    left: 0 !important;
+    right: auto !important;
+    width: 100% !important;
+  }
+  .navbarDropdown {
+  position: absolute !important;
+  top: 100% !important;
+  background: white !important;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  right: auto !important;
+}
+}
+
+@media screen and (max-width: 754px) {
+  .navbarContainer {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 14px;
+    background-color: #1E3FA5;
+  }
+
+  .userProfile {
+    gap: 14px;
+    margin-bottom: 22px;
+    margin-left: 9px;
+    margin-top: 4px;
+  }
+
+  .telecallerNavbar .navLink {
+    gap: 22px;
+    padding: 11px 9px !important;
+  }
+
+  .contentArea {
+    padding: 22px 20px;
+  }
+
+  .navbarLogo {
+    width: 34px !important;
+    height: 34px !important;
+  }
+  .avatarCircle{
+    width: 32px!important;
+    height: 32px!important;
+  }
+
+  /* Ensure dropdown always appears above the username */
+  .sidebar .animatedDropdown {
+    position: absolute !important;
+    bottom: 100% !important;
+    top: auto !important;
+    left: 0 !important;
+    right: auto !important;
+    width: 100% !important;
+  }
+  .navbarDropdown {
+  position: absolute !important;
+  top: 100% !important;
+  background: white !important;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 100% !important;
+
+}
+}
+
+/* Dropdown positioning for navbar user section */
+.navbarDropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #ffffff;
+  border-radius: 8px;
+box-shadow: rgba(9, 30, 66, 0.25) 0px 1px 1px, rgba(9, 30, 66, 0.13) 0px 0px 1px 1px;
+  padding: 0.5rem;
+  min-width: 180px;
+  z-index: 1000;
+  margin-top: 1.5rem;
+}
+
+.navbarDropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.5rem 1rem;
+  color: #394046;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.navbarDropdownItem:hover {
+  background: rgba(3, 38, 143, 0.161);
+  text-decoration: none;
+  cursor: pointer;
+}

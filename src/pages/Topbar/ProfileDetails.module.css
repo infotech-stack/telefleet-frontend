@@ -1,0 +1,123 @@
+/* 🔹 Container + Layout */
+.container {
+  padding: 2rem 0;
+}
+
+.profileCard {
+  /* border: none; */
+       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08) !important;
+            border: 1px solid #e2e8f0 !important;
+}
+
+.profileCardBody {
+  padding: 2rem;
+}
+
+.profileHeader {
+  border-bottom: 1px solid #f1f3f5;
+  padding-bottom: 1rem;
+}
+
+.profileTitle {
+  font-size: 1.5rem;
+}
+
+.profileSubtitle {
+  font-size: 0.95rem;
+}
+
+/* 🔹 Logout Button */
+.logoutButton {
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+}
+
+/* 🔹 Info Cards */
+.infoCard {
+  background: #fcfeff !important;
+    border-radius: 12px !important;
+    border: 1px solid #e3ebf2 !important;
+   transition: all 0.2s ease !important;
+}
+
+.infoCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.infoLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #6c757d;
+}
+
+.infoValue {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #212529;
+}
+
+/* 🔹 Icon styling */
+.iconWrapper {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px; /* rounded square (not full circle) */
+  font-size: 18px;
+}
+
+/* 🔹 Status badge */
+.statusBadge {
+  font-size: 0.65rem;
+  font-weight: 500;
+  padding:4px 12px 4px 12px !important;
+}
+
+/* 🔹 Meta Card */
+.metaCard {
+    background: #fcfeff !important;
+    border-radius: 12px !important;
+    border: 1px solid #e3ebf2 !important;
+   transition: all 0.2s ease !important;
+}
+
+.metaLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.metaValue {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+/* 🔹 Footer Note */
+.footerNote {
+
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #c87705 !important;
+}
+
+/* 🔹 Loading + Not Found */
+.loadingContainer {
+  min-height: 60vh;
+}
+
+.notFoundCard {
+  border-radius: 10px;
+  background: #f8f9fa;
+}
+    
+@media screen and (max-width: 768px) {
+  .logoutButton {
+    margin-top: 14px;
+  }
+}

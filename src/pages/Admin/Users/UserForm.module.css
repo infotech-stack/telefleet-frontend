@@ -1,0 +1,441 @@
+/* Primary color variables */
+:root {
+  --primary-color: #1E3FA4;
+  --primary-light: #4A6BCD;
+  --primary-dark: #142A6B;
+}
+
+/* Card styling */
+.cardBg{
+   border-radius: 0.75rem;
+box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  background: white;
+  padding: 1.5rem;
+
+}
+
+/* Icons styling */
+.primaryIcon {
+  color: var(--primary-color);
+}
+
+.adminIcon {
+  color: #D32F2F; /* Red for admin */
+  font-size: 1.5rem;
+}
+
+.supervisorIcon {
+  color: #388E3C; /* Green for supervisor */
+  font-size: 1.5rem;
+}
+
+.telecallerIcon {
+  color: #1976D2; /* Blue for telecaller */
+  font-size: 1.5rem;
+}
+
+/* Role cards styling */
+.roleCard {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+}
+
+.roleCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(30, 63, 164, 0.1);
+}
+
+.selectedRoleCard {
+  border: 2px solid var(--primary-color);
+  background-color: rgba(30, 63, 164, 0.05);
+}
+
+.roleIconContainer {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(30, 63, 164, 0.1);
+  border-radius: 50%;
+}
+
+.roleTitle {
+  color: var(--primary-dark);
+  font-size: 1rem;
+}
+
+
+/* Button styling */
+.submitButton {
+  background-color: green !important;
+  display: flex;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+
+  border: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.submitButton:hover {
+  background-color: var(--primary-light);
+  transform: translateY(-1px);
+}
+
+.submitButton:active {
+   background-color: rgb(5, 87, 5) !important;
+}
+
+/* Form label spacing */
+.formLabel {
+  padding-bottom: 0.5rem;
+}
+
+.selectedCheckmark {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-size: 0.8rem;
+}
+
+
+
+
+
+
+
+/* Users Table Styles */
+
+/* UserForm.module.css */
+
+/* Table Container */
+.tableHeader {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 4px 12px;
+  overflow-x: auto;
+}
+
+/* Table Styles */
+.usersTable {
+  margin-bottom: 0;
+  border-collapse: separate !important;
+  border-spacing: 0;
+  font-size: 0.95rem;
+  border-radius: 20px 0px 0px 0px !;
+}
+
+/* Table Header */
+.usersTable thead th {
+
+  background: #F8FAFC;
+  color: #040303;
+  font-weight: 600;
+  padding: 1.2rem 1.2rem 1.2rem 1rem;
+  border-bottom: 1px solid #E2E8F0;
+  white-space: nowrap;
+  transition: background-color 0.2s ease-in-out;
+
+}
+.roleBg{
+    display: inline-block !important;
+    border-radius: 20px;
+    padding:4px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #e0e7ff !important;
+    color: #4338ca !important;
+
+}
+.usersTable.tableTop {
+    border-radius: 70px 0px 0px 0px !important;
+}
+/* Hover for Sortable Headers */
+.sortableHeader:hover {
+  background-color: #eef2ff;
+  cursor: pointer;
+}
+
+/* Table Rows */
+.usersTable tbody td {
+  padding: 0.7rem 1rem;
+  vertical-align: middle;
+  /* border-top: 1px solid #f1f3f5; */
+}
+
+/* Zebra Striping */
+.usersTable tbody tr:nth-child(even) {
+  background-color: #fafbfc;
+}
+
+/* Row Hover Effect */
+.usersTable tbody tr:hover {
+  background-color: #f1f5ff;
+  transition: background-color 0.15s ease-in-out;
+}
+
+/* Badge Styling */
+.usersTable .badge {
+  font-size: 0.8rem;
+  padding: 0.4em 0.6em;
+  border-radius: 6px;
+}
+
+/* Actions Buttons */
+.usersTable button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  padding: 0;
+  transition: all 0.2s ease-in-out;
+}
+
+.usersTable button:hover {
+  transform: translateY(-2px);
+}
+
+/* Mobile-Friendly Adjustments */
+@media (max-width: 768px) {
+  .usersTable thead {
+    display: none;
+  }
+
+  .usersTable tbody tr {
+    display: block;
+    margin-bottom: 1rem;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 4px 8px;
+    padding: 0.75rem;
+  }
+
+  .usersTable tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.4rem 0;
+    border-top: none;
+  }
+
+  .usersTable tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #495057;
+  }
+}
+
+
+/* stats card */
+/* stats card */
+/* UserForm.module.css */
+
+/* Base stat card styling */
+.statCard,
+.statCardWithIcon {
+  background: white !important;
+  padding: 24px !important;
+  border-radius: 12px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  border: none !important;
+  border-left: 4px solid var(--accent-color) !important; /* use CSS variable */
+  transition: all 0.2s ease !important;
+  position: relative !important;
+  overflow: hidden !important;
+  height: 100% !important;
+}
+
+.statCard:hover,
+.statCardWithIcon:hover {
+  animation: cardHover 0.2s ease forwards;
+}
+
+/* Corner accent pseudo-element */
+.cornerAccent {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 80px;
+  height: 80px;
+  opacity: 0.1;
+  border-radius: 50%;
+  transform: translate(25px, -25px);
+  pointer-events: none;
+  background: var(--accent-color);
+}
+
+/* Stat header */
+.statHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/* Icon style with background using the CSS variable */
+.statIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  flex-shrink: 0;
+  background: var(--accent-color); /* same as border-left */
+}
+
+/* Text styling */
+.statLabel {
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 500;
+
+}
+
+.statValueLarge {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e293b;
+  position: relative;
+  z-index: 1;
+ 
+}
+
+/* Color variants: define CSS variables for each card type */
+.totalCard {
+  --accent-color: #8b5cf6;
+}
+
+.telecallerCard {
+  --accent-color: #f59e0b;
+}
+
+.supervisorCard {
+  --accent-color: #10b981;
+}
+
+.adminCard {
+  --accent-color: #ef4444;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .statCard,
+  .statCardWithIcon {
+    margin-bottom: 16px !important;
+  }
+
+  .statValueLarge {
+    font-size: 28px;
+  }
+
+  .statIcon {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+}
+
+/* Animation keyframes */
+@keyframes cardHover {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-2px);
+  }
+}
+
+/* Utility classes */
+.centerContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.leftAlign {
+  text-align: left;
+}
+
+/* Bootstrap override helpers */
+.noBootstrapPadding {
+  padding: 24px !important;
+}
+
+.noBootstrapBorder {
+  border: none !important;
+  border-left: 4px solid !important;
+}
+
+
+
+
+
+
+/* user filters */
+.userFilterBg{
+  background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+/* Container for each input + icon */
+.filterControl {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  border: 1.5px solid #d1d5db; /* subtle gray border */
+  border-radius: 9px;
+  padding: 6px 12px;
+  transition: border-color 0.2s ease;
+}
+
+.filterControl:focus-within {
+  border-color: #6366f1; /* subtle violet focus */
+  box-shadow: 0 0 6px rgba(99, 102, 241, 0.4);
+}
+
+/* Icon styles: no background, just color */
+.filterIcon {
+  color: #6b7280; /* gray-500 */
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* Inputs and selects: no border, full width */
+.filterInput {
+  border: none !important;
+  outline: none !important;
+  font-size: 1rem;
+  flex: 1;
+  background: transparent;
+  color: #0c0f15;
+  padding: 4px 0;
+}
+.filterInput::placeholder {
+  color: #0C0F15;
+}
+/* Remove bootstrap input group margin/padding */
+.input-group {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
